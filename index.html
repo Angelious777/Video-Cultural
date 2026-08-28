@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!--
+        ==========================================================
+        CONFIGURACIÓN DE LA PÁGINA
+        ==========================================================
+
+        Si posteriormente quieres cambiar el título que aparece
+        en la pestaña del navegador, modifica este texto.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ANTAÑA: La Memoria del Sol</title>
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+
+<body>
+
+    <!-- ==========================================================
+         FONDO / EFECTOS
+         ========================================================== -->
+
+    <div class="background-overlay"></div>
+
+
+    <!-- ==========================================================
+         NAVEGACIÓN
+         ========================================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-logo">
+            ANTAÑA
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#proyecto">Proyecto</a>
+            <a href="#requisitos">Presentación</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ==========================================================
+         PORTADA
+         ========================================================== -->
+
+    <main>
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-content">
+
+                <!--
+                    AQUÍ PUEDES CAMBIAR EL TÍTULO PRINCIPAL
+                -->
+
+                <p class="eyebrow">
+                    TALLER DE PROYECTOS · DESARROLLO DE SOFTWARE
+                </p>
+
+                <h1>
+                    ANTAÑA
+                    <span>La Memoria del Sol</span>
+                </h1>
+
+                <p class="hero-description">
+                    Del relato oral a una experiencia audiovisual
+                    y digital.
+                </p>
+
+                <div class="hero-data">
+
+                    <div>
+                        <span>Estudiante</span>
+                        <strong>Angel Daniel Escobar</strong>
+                    </div>
+
+                    <div>
+                        <span>Mención</span>
+                        <strong>Desarrollo de Software</strong>
+                    </div>
+
+                    <div>
+                        <span>Duración</span>
+                        <strong>1:55</strong>
+                    </div>
+
+                </div>
+
+                <button class="primary-button" onclick="scrollToSection('proyecto')">
+                    Explorar proyecto
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================================
+             INTRODUCCIÓN
+             ====================================================== -->
+
+        <section id="proyecto" class="intro-section">
+
+            <div class="section-label">
+                01 · EL PROYECTO
+            </div>
+
+            <div class="intro-grid">
+
+                <div>
+
+                    <h2>
+                        Una memoria que
+                        <span>decidió continuar.</span>
+                    </h2>
+
+                </div>
+
+                <div>
+
+                    <p>
+                        ANTAÑA: La Memoria del Sol parte de un relato
+                        relacionado con la tradición del Año Nuevo
+                        Aymara en el Cerro Antaña.
+                    </p>
+
+                    <p>
+                        La historia primero conserva el contexto
+                        original del relato y posteriormente plantea
+                        una reinterpretación tecnológica situada
+                        en un futuro distante.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================================
+             REQUISITOS
+             ====================================================== -->
+
+        <section id="requisitos" class="requirements-section">
+
+            <div class="section-heading">
+
+                <div class="section-label">
+                    02 · PRESENTACIÓN
+                </div>
+
+                <h2>
+                    Componentes del proyecto
+                </h2>
+
+                <p>
+                    Selecciona cada elemento para explorar
+                    la documentación del proyecto.
+                </p>
+
+            </div>
+
+
+            <!-- ==================================================
+                 BOTONES
+                 ================================================== -->
+
+            <div class="requirements-grid">
+
+                <button
+                    class="requirement-button active"
+                    data-section="relato">
+
+                    <span class="number">01</span>
+                    <span>Relato elegido</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="adaptacion">
+
+                    <span class="number">02</span>
+                    <span>Adaptación</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="guion">
+
+                    <span class="number">03</span>
+                    <span>Guion técnico-literario</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="heroe">
+
+                    <span class="number">04</span>
+                    <span>Camino del Héroe</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="storyboard">
+
+                    <span class="number">05</span>
+                    <span>Storyboard</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="video">
+
+                    <span class="number">06</span>
+                    <span>Video final</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="kusi">
+
+                    <span class="number">07</span>
+                    <span>Solución · KUSI</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="mockups">
+
+                    <span class="number">08</span>
+                    <span>Mockups</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="ia">
+
+                    <span class="number">09</span>
+                    <span>Uso de IA</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="presentacion">
+
+                    <span class="number">10</span>
+                    <span>Presentación</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="conclusion">
+
+                    <span class="number">11</span>
+                    <span>Conclusiones</span>
+
+                </button>
+
+
+                <button
+                    class="requirement-button"
+                    data-section="creditos">
+
+                    <span class="number">12</span>
+                    <span>Créditos</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- ==================================================
+                 CONTENEDOR DINÁMICO
+                 ================================================== -->
+
+            <div id="content-container" class="content-container">
+
+                <!--
+                    JavaScript colocará aquí el contenido
+                    correspondiente al botón seleccionado.
+                -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================================
+         FOOTER
+         ========================================================== -->
+
+    <footer>
+
+        <div>
+            ANTAÑA · LA MEMORIA DEL SOL
+        </div>
+
+        <div>
+            Taller de Proyectos · Desarrollo de Software
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

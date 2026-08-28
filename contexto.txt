@@ -1,0 +1,890 @@
+# ANTAÑA: LA MEMORIA DEL SOL
+
+## Pipeline técnico de producción audiovisual asistida por Inteligencia Artificial
+
+---
+
+## 1. Descripción general
+
+**ANTAÑA: LA MEMORIA DEL SOL** es una cinemática de videojuego de aventura desarrollada mediante un flujo híbrido de **generación audiovisual con Inteligencia Artificial y edición de video tradicional**.
+
+La producción parte de un relato oral relacionado con la revitalización del rito del Año Nuevo Aymara en el Cerro Antaña, en Pucarani. Este material fue adaptado a una narrativa basada en el **Camino del Héroe**, incorporando posteriormente una reinterpretación tecnológica ambientada en un futuro distópico.
+
+El objetivo no fue generar el video completo mediante una única herramienta de Inteligencia Artificial, sino construirlo progresivamente a partir de diferentes recursos visuales y audiovisuales generados por IA.
+
+El flujo general de producción fue:
+
+```text
+GUION TÉCNICO-LITERARIO
+          ↓
+     11 ESCENAS
+          ↓
+DESCOMPOSICIÓN EN PLANOS
+          ↓
+   KEYFRAMES / IMÁGENES
+          ↓
+GENERACIÓN IA DE VIDEO
+          ↓
+  CLIPS CORTOS DE VIDEO
+          ↓
+MONTAJE MANUAL EN EDITOR
+          ↓
+   NARRACIÓN + MÚSICA
+          ↓
+    EFECTOS DE SONIDO
+          ↓
+      SUBTÍTULOS
+          ↓
+       CRÉDITOS
+          ↓
+      VIDEO FINAL
+```
+
+---
+
+# 2. Punto de partida: el guion técnico-literario
+
+La producción comenzó con un **guion técnico-literario de 11 escenas**, con una duración estimada de **1 minuto y 55 segundos**.
+
+Las escenas fueron:
+
+1. El Cerro
+2. La Espera
+3. La Mesa
+4. Tata Inti
+5. El Deseo
+6. La Memoria
+7. Siglos Después
+8. El Vestigio
+9. KUSI
+10. Recordar
+11. Transmitir
+
+Estas 11 escenas representan las principales unidades narrativas de la historia.
+
+Sin embargo, una escena narrativa no necesariamente corresponde a una única imagen o plano audiovisual.
+
+Por ejemplo, una escena puede comenzar con un plano general, pasar a un plano medio y terminar con un primer plano.
+
+Por esta razón fue necesario realizar una segunda etapa de descomposición.
+
+---
+
+# 3. Descomposición del storyboard en keyframes
+
+Cada una de las 11 escenas fue dividida en diferentes momentos visuales.
+
+A cada uno de estos momentos se le asignó una imagen de referencia denominada **keyframe** o imagen maestra.
+
+El keyframe funciona como una representación visual del estado que debe tener una toma determinada.
+
+Por ejemplo:
+
+```text
+ESCENA 2 — LA ESPERA
+          │
+          ├── KF02A — Comunidad llegando
+          │
+          └── KF02B — Preparación ceremonial
+```
+
+Otro ejemplo:
+
+```text
+ESCENA 4 — TATA INTI
+          │
+          ├── KF05A — Espera del amanecer
+          │
+          └── KF05B — Aparición del Sol
+```
+
+De esta manera, las 11 escenas narrativas se transformaron en aproximadamente **24 keyframes o imágenes maestras**.
+
+Esto permitió tener un mayor control sobre:
+
+* composición;
+* personajes;
+* escenarios;
+* iluminación;
+* posición de cámara;
+* continuidad visual;
+* acciones;
+* transición entre escenas.
+
+---
+
+# 4. Función técnica del keyframe
+
+Un keyframe no representa necesariamente un video terminado.
+
+Su función principal es establecer el **estado visual de una toma** antes de animarla.
+
+Cada imagen maestra define elementos como:
+
+```text
+KEYFRAME
+│
+├── Personaje
+├── Vestimenta
+├── Escenario
+├── Iluminación
+├── Composición
+├── Perspectiva
+├── Objetos
+└── Estilo artístico
+```
+
+Esto fue especialmente importante porque las herramientas generativas pueden modificar elementos cuando reciben únicamente una descripción textual.
+
+Al utilizar una imagen como referencia, se reduce la cantidad de decisiones visuales que el modelo debe inventar.
+
+---
+
+# 5. Generación de las imágenes maestras
+
+Las imágenes fueron creadas mediante herramientas de generación de imágenes por Inteligencia Artificial.
+
+Los prompts utilizados fueron diseñados para mantener una dirección artística consistente.
+
+Las principales características visuales establecidas fueron:
+
+* estilo **2D Dark Fantasy**;
+* estética de cinemática de videojuego;
+* ambientación andina;
+* mundo distópico tecnológico;
+* iluminación cinematográfica;
+* composición panorámica;
+* continuidad de personajes;
+* continuidad de vestimenta;
+* continuidad de escenarios.
+
+La generación de imágenes se realizó de manera progresiva.
+
+Primero se establecieron imágenes principales y posteriormente se generaron imágenes adicionales procurando mantener las mismas características visuales mediante prompts específicos de continuidad.
+
+---
+
+# 6. De imágenes estáticas a videos
+
+Una vez obtenidos los keyframes, comenzó la segunda fase de generación:
+
+## Image-to-Video
+
+En esta etapa las imágenes maestras fueron utilizadas como referencia para generar pequeños fragmentos de video.
+
+El proceso puede representarse como:
+
+```text
+IMAGEN MAESTRA
+      +
+PROMPT DE MOVIMIENTO
+      ↓
+MODELO DE VIDEO IA
+      ↓
+VIDEO CORTO
+```
+
+El prompt de video no tenía como objetivo volver a diseñar completamente la escena.
+
+Su función principal era indicar al modelo:
+
+* qué elementos debían moverse;
+* cómo debía moverse la cámara;
+* qué elementos debían permanecer estáticos;
+* qué atmósfera debía conservarse;
+* cuánto movimiento debía tener la escena;
+* qué características visuales no debían modificarse.
+
+Por ejemplo:
+
+```text
+IMAGEN:
+Cerro Antaña antes del amanecer
+
++
+
+ANIMACIÓN:
+- movimiento lento de cámara
+- niebla desplazándose
+- viento suave
+- movimiento de vegetación
+- iluminación progresiva
+
+↓
+
+VIDEO CORTO
+```
+
+---
+
+# 7. ¿Por qué se utilizaron videos cortos?
+
+Una decisión técnica importante fue **no intentar generar los 1:55 minutos completos mediante una única generación de IA**.
+
+Los modelos de generación de video presentan mayores dificultades para mantener consistencia durante secuencias prolongadas.
+
+Una generación demasiado larga puede provocar:
+
+* cambios en el rostro del personaje;
+* deformaciones;
+* modificaciones de vestimenta;
+* aparición o desaparición de objetos;
+* cambios de escenario;
+* inconsistencias de iluminación;
+* movimientos poco naturales.
+
+Por ello se optó por generar múltiples clips de corta duración.
+
+El proceso fue:
+
+```text
+GENERAR
+   ↓
+REVISAR
+   ↓
+SELECCIONAR
+   ↓
+ACEPTAR / REPETIR
+   ↓
+SIGUIENTE PLANO
+```
+
+Esto proporcionó mayor control sobre el resultado final.
+
+---
+
+# 8. Herramientas utilizadas para la generación de video
+
+Para transformar las imágenes en movimiento se utilizaron diferentes plataformas de generación de video mediante IA.
+
+Entre las herramientas utilizadas se encuentran:
+
+* **Kling**
+* **Hailuo**
+* **Vidu**
+
+La utilización de diferentes plataformas estuvo relacionada principalmente con:
+
+1. disponibilidad de créditos gratuitos;
+2. límites de generación de cada plataforma;
+3. características de los diferentes modelos;
+4. necesidad de continuar la producción cuando se agotaban los créditos de una herramienta.
+
+Por esta razón, el video final no depende de un único modelo generativo.
+
+---
+
+# 9. Generación de clips independientes
+
+Cada keyframe fue utilizado como base para producir un clip independiente.
+
+El resultado puede representarse de la siguiente manera:
+
+```text
+KF01  → VIDEO 01
+KF02A → VIDEO 02
+KF02B → VIDEO 03
+KF03  → VIDEO 04
+KF04  → VIDEO 05
+...
+KF21  → VIDEO FINAL
+```
+
+En determinadas escenas se utilizaron dos imágenes como referencia dentro de una misma generación para crear una transición continua entre un estado inicial y uno final.
+
+Esto permitió reducir generaciones y producir transiciones más naturales.
+
+---
+
+# 10. Diferencia entre keyframes y videos
+
+Es importante diferenciar ambos conceptos.
+
+### Keyframe
+
+Es una **imagen maestra** que define la apariencia visual de una toma.
+
+### Video generado
+
+Es la **animación temporal** de esa imagen.
+
+Por lo tanto:
+
+```text
+KEYFRAME
+Imagen estática
+     ↓
+IMAGE-TO-VIDEO
+     ↓
+CLIP ANIMADO
+```
+
+Los keyframes funcionan como los puntos visuales de referencia, mientras que los clips contienen el movimiento.
+
+---
+
+# 11. Montaje manual
+
+Después de generar los diferentes clips, estos fueron llevados a un **editor de video no lineal**.
+
+El montaje se realiza manualmente.
+
+Esto significa que la Inteligencia Artificial no decide la estructura final del video.
+
+El editor organiza los clips de acuerdo con el guion.
+
+La secuencia general es:
+
+```text
+KF01
+ ↓
+KF02A
+ ↓
+KF02B
+ ↓
+KF03
+ ↓
+KF04
+ ↓
+KF05A
+ ↓
+KF05B
+ ↓
+KF06
+ ↓
+KF07
+ ↓
+KF08
+ ↓
+...
+KF21
+```
+
+De esta manera, los clips independientes pasan a formar una única secuencia audiovisual.
+
+---
+
+# 12. Recorte de los clips
+
+Los videos generados por IA no necesariamente tienen exactamente la duración requerida por el guion.
+
+Por eso se realiza un proceso de **trimming o recorte temporal**.
+
+Por ejemplo:
+
+```text
+CLIP GENERADO
+8 segundos
+     ↓
+SELECCIÓN DEL FRAGMENTO ÚTIL
+     ↓
+5 segundos utilizados
+```
+
+El objetivo es conservar las partes más útiles del video y eliminar:
+
+* movimientos innecesarios;
+* errores generativos;
+* deformaciones;
+* comienzos poco naturales;
+* finales innecesarios.
+
+La duración final de cada plano se determina durante el montaje.
+
+---
+
+# 13. Relación entre las escenas y los keyframes
+
+La estructura de montaje se organizó de la siguiente manera:
+
+| Escena             | Tiempo aproximado | Keyframes              |
+| ------------------ | ----------------: | ---------------------- |
+| 01. El Cerro       |         0:00–0:10 | KF01                   |
+| 02. La Espera      |         0:10–0:20 | KF02A, KF02B           |
+| 03. La Mesa        |         0:20–0:31 | KF03, KF04             |
+| 04. Tata Inti      |         0:31–0:45 | KF05A, KF05B           |
+| 05. El Deseo       |         0:45–0:59 | KF06                   |
+| 06. La Memoria     |         0:59–1:12 | KF07, KF08             |
+| 07. Siglos Después |         1:12–1:21 | KF09                   |
+| 08. El Vestigio    |         1:21–1:31 | KF10, KF11             |
+| 09. KUSI           |         1:31–1:42 | KF12, KF13             |
+| 10. Recordar       |         1:42–1:50 | KF14, KF15, KF16, KF17 |
+| 11. Transmitir     |         1:50–1:55 | KF18, KF19, KF20, KF21 |
+
+Esta distribución demuestra cómo un storyboard relativamente pequeño puede convertirse en una cantidad mayor de planos audiovisuales.
+
+---
+
+# 14. El montaje sigue al guion
+
+Los clips generados por IA se adaptan al guion y no al contrario.
+
+El guion establece:
+
+* duración;
+* orden;
+* acción;
+* función narrativa;
+* tipo de plano;
+* transición;
+* diálogo;
+* narración.
+
+La IA proporciona el material visual, mientras que el montaje determina cómo se utiliza.
+
+Por lo tanto:
+
+> **La Inteligencia Artificial genera los recursos audiovisuales; la edición determina la estructura narrativa final.**
+
+---
+
+# 15. Transición entre el pasado y el futuro
+
+Uno de los elementos principales del montaje es la transición entre el relato cultural original y la reinterpretación tecnológica.
+
+Esta transición utiliza el **tejido andino** como elemento visual de conexión.
+
+El proceso conceptual es:
+
+```text
+TEJIDO
+   ↓
+PATRÓN ANDINO
+   ↓
+HILOS
+   ↓
+LÍNEAS DE DATOS
+   ↓
+INTERFAZ DIGITAL
+   ↓
+CIUDAD DISTÓPICA
+```
+
+De esta manera, el cambio temporal no ocurre de manera completamente arbitraria.
+
+El elemento cultural del pasado se convierte visualmente en el elemento tecnológico del futuro.
+
+Esto representa la idea central del proyecto:
+
+> La tecnología no reemplaza la memoria cultural; puede convertirse en una herramienta para conservarla y transmitirla.
+
+---
+
+# 16. Continuidad visual
+
+Debido a que se utilizaron diferentes herramientas de Inteligencia Artificial, se establecieron elementos constantes para reducir las diferencias entre generaciones.
+
+## Personaje
+
+Se buscó mantener:
+
+* rostro;
+* cabello;
+* vestimenta;
+* edad;
+* proporciones;
+* características físicas.
+
+## Escenarios
+
+Se mantuvieron referencias consistentes para:
+
+* Cerro Antaña;
+* paisaje andino;
+* espacios comunitarios;
+* ciudad distópica;
+* espacios tecnológicos.
+
+## Dirección artística
+
+Se mantuvieron:
+
+* estilo 2D;
+* estética Dark Fantasy;
+* composición cinematográfica;
+* iluminación dramática;
+* atmósfera de videojuego de aventura.
+
+---
+
+# 17. Dirección de color
+
+La estética también se utilizó para diferenciar temporalmente las dos partes de la historia.
+
+### Mundo ancestral
+
+Predominan:
+
+* tonos oscuros;
+* grises;
+* azules;
+* tonos tierra;
+* iluminación cálida del fuego;
+* tonos dorados del amanecer.
+
+### Mundo tecnológico
+
+Predominan:
+
+* tonos fríos;
+* ambientes oscuros;
+* iluminación artificial;
+* elementos electrónicos;
+* contrastes tecnológicos.
+
+### Reinterpretación
+
+Cuando Amaru comienza a recuperar la memoria, ambos lenguajes visuales empiezan a mezclarse.
+
+```text
+MUNDO ANCESTRAL
+       ↓
+  TRANSICIÓN
+       ↓
+MUNDO TECNOLÓGICO
+       ↓
+RECUPERACIÓN
+       ↓
+FUSIÓN DE AMBOS
+```
+
+Esto permite representar visualmente la transformación del protagonista.
+
+---
+
+# 18. Integración del audio
+
+Una vez establecido el montaje visual, se incorporan los elementos sonoros.
+
+El sistema de audio está compuesto por tres capas principales:
+
+```text
+                 AUDIO
+                   │
+        ┌──────────┼──────────┐
+        ↓          ↓          ↓
+   NARRACIÓN    MÚSICA       SFX
+```
+
+## Narración
+
+La narración funciona como guía principal de la historia.
+
+Explica:
+
+* contexto;
+* conflicto;
+* significado;
+* transición;
+* reflexión final.
+
+## Música
+
+La música cambia junto con el mundo narrativo.
+
+### Primera parte
+
+Atmósfera inspirada en el entorno andino y ceremonial.
+
+### Segunda parte
+
+Música electrónica oscura y minimalista.
+
+### Reinterpretación
+
+Ambos elementos comienzan a fusionarse.
+
+Esto representa la unión entre:
+
+**memoria cultural + tecnología.**
+
+## Efectos de sonido
+
+Se incorporan efectos ambientales como:
+
+* viento;
+* fuego;
+* pasos;
+* ambiente de comunidad;
+* sonidos urbanos;
+* sonidos electrónicos;
+* escaneo;
+* interfaz digital.
+
+---
+
+# 19. Jerarquía del audio
+
+La voz debe mantenerse siempre por encima de la música.
+
+La mezcla se plantea de esta manera:
+
+```text
+VOZ
+████████████████████
+
+MÚSICA
+██████████
+
+AMBIENTE / SFX
+██████
+```
+
+Cuando existe narración o diálogo, la música se reduce para evitar que interfiera con la comprensión.
+
+En momentos sin diálogo, la música puede recuperar protagonismo.
+
+---
+
+# 20. Subtítulos
+
+Los subtítulos se incorporan durante la etapa final de edición.
+
+La razón para dejarlos al final es evitar tener que reajustarlos constantemente durante los cambios de montaje.
+
+El orden recomendado es:
+
+```text
+MONTAJE VISUAL
+      ↓
+NARRACIÓN
+      ↓
+SINCRONIZACIÓN
+      ↓
+SUBTÍTULOS
+```
+
+Los subtítulos deben aparecer únicamente durante las partes donde exista narración, diálogo o información relevante en pantalla.
+
+---
+
+# 21. Créditos
+
+Los créditos se colocan al final del video.
+
+El cierre incluye:
+
+```text
+ANTAÑA: LA MEMORIA DEL SOL
+
+Una memoria permanece viva
+cuando alguien decide transmitirla.
+
+Basado en el testimonio oral
+"Revitalización del Rito del Año Nuevo Aymara
+en el Cerro Antaña"
+
+Archivo Oral de la Carrera de Literatura — UMSA
+Pucarani, Ancocagua — 2006
+
+Adaptación narrativa y producción audiovisual:
+Angel Daniel Escobar
+```
+
+Los créditos deben mantenerse breves para respetar la duración máxima del proyecto.
+
+---
+
+# 22. Estructura técnica completa
+
+El pipeline completo de producción puede resumirse así:
+
+```text
+                         GUION
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ 11 ESCENAS      │
+                  │ NARRATIVAS      │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  DESCOMPOSICIÓN
+                    EN PLANOS
+                           │
+                           ▼
+                  ~24 KEYFRAMES
+                 / IMÁGENES MAESTRAS
+                           │
+                           ▼
+                    IMAGE-TO-VIDEO
+                           │
+             ┌─────────────┼─────────────┐
+             ▼             ▼             ▼
+           KLING         HAILUO          VIDU
+             │             │             │
+             └─────────────┼─────────────┘
+                           ▼
+                  CLIPS CORTOS DE IA
+                           │
+                           ▼
+                  RECORTE / TRIMMING
+                           │
+                           ▼
+                  MONTAJE MANUAL
+                           │
+              ┌────────────┼────────────┐
+              ▼            ▼            ▼
+          NARRACIÓN      MÚSICA        SFX
+              │            │            │
+              └────────────┼────────────┘
+                           ▼
+                      SUBTÍTULOS
+                           │
+                           ▼
+                        CRÉDITOS
+                           │
+                           ▼
+                    EXPORTACIÓN
+                           │
+                           ▼
+                  VIDEO FINAL ~1:55
+```
+
+---
+
+# 23. Justificación del uso de Inteligencia Artificial
+
+La Inteligencia Artificial fue utilizada principalmente para acelerar y facilitar la creación de recursos audiovisuales que tradicionalmente requerirían una producción mucho más extensa.
+
+Su utilización permitió:
+
+* generar escenarios;
+* crear personajes;
+* establecer una dirección artística;
+* producir imágenes conceptuales;
+* transformar imágenes estáticas en movimiento;
+* experimentar con diferentes composiciones;
+* producir clips cinematográficos;
+* realizar iteraciones rápidas.
+
+Sin embargo, la IA no sustituyó completamente el proceso creativo.
+
+Las decisiones de:
+
+* adaptación del relato;
+* estructura narrativa;
+* Camino del Héroe;
+* selección de escenas;
+* composición del storyboard;
+* selección de keyframes;
+* selección de clips;
+* duración;
+* montaje;
+* narración;
+* música;
+* efectos;
+* subtítulos;
+
+fueron definidas dentro del proceso de producción.
+
+---
+
+# 24. Tipo de producción
+
+Por sus características, el proyecto puede definirse técnicamente como:
+
+> **Producción audiovisual híbrida asistida por Inteligencia Artificial.**
+
+También puede describirse como un flujo:
+
+> **Text-to-Image → Image-to-Video → Non-Linear Editing → Postproducción audiovisual.**
+
+En términos simplificados:
+
+```text
+TEXTO
+ ↓
+IMAGEN
+ ↓
+VIDEO
+ ↓
+MONTAJE
+ ↓
+AUDIO
+ ↓
+POSTPRODUCCIÓN
+ ↓
+PRODUCTO FINAL
+```
+
+---
+
+# 25. Resultado final esperado
+
+El resultado es una cinemática de aproximadamente **1 minuto y 55 segundos**, en formato:
+
+```text
+Resolución: 1920 × 1080
+Relación: 16:9
+Formato: MP4
+Estilo: 2D Dark Fantasy
+Género: Aventura / Cinemática de videojuego
+Duración: ~1:55
+```
+
+La pieza audiovisual presenta primero el contexto cultural original relacionado con Antaña y posteriormente realiza una reinterpretación tecnológica que plantea una solución contemporánea mediante el sistema ficticio **KUSI**.
+
+El arco narrativo sigue el Camino del Héroe:
+
+```text
+Mundo ordinario
+       ↓
+Llamado
+       ↓
+Duda
+       ↓
+Mentor
+       ↓
+Cruce del umbral
+       ↓
+Pruebas
+       ↓
+Gran desafío
+       ↓
+Recompensa
+       ↓
+Regreso
+       ↓
+Transformación
+```
+
+La transformación final de Amaru consiste en pasar de ser un joven que encuentra un fragmento cuyo significado desconoce a convertirse en **transmisor activo de una memoria cultural recuperada**.
+
+---
+
+# 26. Concepto técnico central
+
+El principio fundamental de la producción puede resumirse en:
+
+> **La Inteligencia Artificial se utilizó como herramienta de generación y transformación de recursos audiovisuales, mientras que la estructura narrativa, selección de recursos y construcción de la pieza final se realizaron mediante un proceso de edición y dirección audiovisual.**
+
+Por lo tanto, el producto final no es una única generación automática.
+
+Es el resultado de un **pipeline de producción por etapas**:
+
+```text
+RELATO ORIGINAL
+       ↓
+ADAPTACIÓN NARRATIVA
+       ↓
+GUION
+       ↓
+STORYBOARD
+       ↓
+KEYFRAMES
+       ↓
+GENERACIÓN DE VIDEO IA
+       ↓
+CLIPS INDEPENDIENTES
+       ↓
+MONTAJE MANUAL
+       ↓
+DISEÑO SONORO
+       ↓
+POSTPRODUCCIÓN
+       ↓
+CINEMÁTICA FINAL
+```
+
+Este procedimiento permite combinar las capacidades generativas de la Inteligencia Artificial con las técnicas tradicionales de producción y edición audiovisual.
