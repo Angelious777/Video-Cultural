@@ -1,0 +1,281 @@
+============================================================
+ANTAÑA: LA MEMORIA DEL SOL
+REGISTRO DE TECNOLOGÍAS, HERRAMIENTAS E IA UTILIZADAS
+=====================================================
+
+PROYECTO:
+ANTAÑA: LA MEMORIA DEL SOL
+
+TIPO:
+Cinemática audiovisual interactiva / Proyecto multimedia
+
+DURACIÓN DEL VIDEO:
+2:06
+
+RESOLUCIÓN:
+1920 × 1080
+
+RELACIÓN DE ASPECTO:
+16:9
+
+============================================================
+
+1. INTELIGENCIA ARTIFICIAL — GENERACIÓN Y DESARROLLO
+============================================================
+
+CHATGPT
+Uso:
+
+* Desarrollo de la idea narrativa.
+* Elaboración y refinamiento del guion.
+* Desarrollo del storyboard.
+* Estructuración de keyframes.
+* Elaboración de prompts.
+* Planificación de generación de imágenes y videos.
+* Diseño de la estructura audiovisual.
+* Diseño conceptual de la página web.
+* Apoyo en programación y desarrollo.
+* Organización y documentación técnica del proyecto.
+
+GOOGLE GEMINI
+Uso:
+
+* Generación de imágenes.
+* Apoyo en la creación de recursos visuales del proyecto.
+
+CODEX — AGENTE DE IA
+Uso:
+
+* Estructuración del código del repositorio.
+* Organización de archivos y componentes.
+* Apoyo en el desarrollo de la aplicación web.
+* Implementación y organización técnica del proyecto.
+
+============================================================
+2. GENERACIÓN DE IMÁGENES
+=========================
+
+CHATGPT
+Uso:
+
+* Generación de imágenes utilizadas como recursos visuales
+  y keyframes del proyecto.
+
+GOOGLE GEMINI
+Uso:
+
+* Generación de imágenes para complementar los keyframes
+  y recursos visuales.
+
+============================================================
+3. GENERACIÓN DE VIDEO MEDIANTE IA
+==================================
+
+KLING AI
+Uso:
+
+* Generación de videos a partir de imágenes/keyframes.
+* Animación de escenas manteniendo como referencia las imágenes
+  generadas previamente.
+
+HAILUO AI
+Uso:
+
+* Generación de clips de video a partir de imágenes.
+* Animación de diferentes escenas de la narrativa.
+
+VIDU AI
+Uso:
+
+* Generación de videos a partir de imágenes.
+* Animación de escenas y continuidad visual.
+
+GOOGLE FLOW STUDIO
+Uso:
+
+* Generación y experimentación de contenido audiovisual mediante IA.
+* Creación de recursos de video para complementar el proyecto.
+
+============================================================
+4. GENERACIÓN DE VOCES Y AUDIO
+==============================
+
+ELEVENLABS
+Uso:
+
+* Generación de la voz del narrador.
+* Generación de voces de personajes.
+* Adaptación de diálogos.
+* Generación de voces para escenas específicas.
+* Creación de efectos de sonido mediante IA.
+
+VOZ PRINCIPAL DEL NARRADOR:
+"El Faraón - Fullm Clear, Mellow"
+
+============================================================
+5. GENERACIÓN DE MÚSICA
+=======================
+
+GOOGLE FLOW MUSIC
+Uso:
+
+* Generación de música ambiental para la cinemática.
+* Creación de ambientes musicales diferenciados para las
+  distintas etapas narrativas.
+
+AMBIENTES PRINCIPALES:
+
+1. Ambiente ancestral / andino.
+2. Ambiente futurista / tecnológico.
+3. Ambiente de memoria / cierre.
+
+La música fue diseñada para evolucionar junto con la narrativa,
+pasando de elementos ancestrales a elementos electrónicos y
+posteriormente combinando ambas identidades.
+
+============================================================
+6. EDICIÓN Y MONTAJE DEL VIDEO
+==============================
+
+MICROSOFT CLIPCHAMP
+Uso:
+
+* Montaje final de todos los videos generados mediante IA.
+* Organización de las escenas.
+* Recorte y ajuste de duración de los clips.
+* Incorporación de transiciones.
+* Sincronización de audio y video.
+* Incorporación de narración.
+* Incorporación de música.
+* Incorporación de efectos de sonido.
+* Edición y mezcla audiovisual.
+* Exportación del video final.
+
+DURACIÓN FINAL APROXIMADA:
+1:55
+
+============================================================
+7. DESARROLLO WEB
+=================
+
+GITHUB
+Uso:
+
+* Almacenamiento del código fuente.
+* Control y organización del repositorio.
+* Gestión de archivos del proyecto.
+* Publicación y mantenimiento del código.
+
+RENDER
+Uso:
+
+* Despliegue de la aplicación web.
+* Hospedaje del proyecto.
+* Publicación de la página web para su acceso mediante Internet.
+
+CHATGPT
+Uso:
+
+* Diseño conceptual de la página web.
+* Estructuración de la interfaz.
+* Apoyo en el desarrollo del código.
+* Diseño de la experiencia de usuario.
+
+CODEX — AGENTE DE IA
+Uso:
+
+* Organización de la estructura del repositorio.
+* Desarrollo y modificación del código.
+* Implementación de componentes.
+* Apoyo en la integración de las diferentes partes
+  de la aplicación web.
+
+============================================================
+8. FLUJO TECNOLÓGICO GENERAL
+============================
+
+El proyecto se desarrolló mediante el siguiente flujo:
+
+IDEA Y NARRATIVA
+↓
+CHATGPT / GEMINI
+↓
+GENERACIÓN DE IMÁGENES
+↓
+KEYFRAMES
+↓
+KLING / HAILUO / VIDU / GOOGLE FLOW STUDIO
+↓
+GENERACIÓN DE VIDEOS
+↓
+CLIPCHAMP
+↓
+MONTAJE VISUAL
+↓
+ELEVENLABS
+↓
+GENERACIÓN DE VOCES Y EFECTOS
+↓
+GOOGLE FLOW MUSIC
+↓
+GENERACIÓN DE MÚSICA AMBIENTAL
+↓
+CLIPCHAMP
+↓
+MEZCLA FINAL DE AUDIO Y VIDEO
+↓
+VIDEO FINAL
+↓
+GITHUB
+↓
+RENDER
+↓
+PÁGINA WEB DEL PROYECTO
+
+============================================================
+9. RESUMEN DE TECNOLOGÍAS UTILIZADAS
+====================================
+
+INTELIGENCIA ARTIFICIAL:
+
+* ChatGPT
+* Google Gemini
+* Codex
+
+GENERACIÓN DE IMÁGENES:
+
+* ChatGPT
+* Google Gemini
+
+GENERACIÓN DE VIDEO:
+
+* Kling AI
+* Hailuo AI
+* Vidu AI
+* Google Flow Studio
+
+GENERACIÓN DE VOZ:
+
+* ElevenLabs
+
+GENERACIÓN DE MÚSICA:
+
+* Google Flow Music
+
+EDICIÓN DE VIDEO:
+
+* Microsoft Clipchamp
+
+DESARROLLO Y CONTROL DE CÓDIGO:
+
+* GitHub
+* Codex
+* ChatGPT
+
+DESPLIEGUE WEB:
+
+* Render
+
+============================================================
+FIN DEL REGISTRO
+================

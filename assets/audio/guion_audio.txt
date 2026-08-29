@@ -1,0 +1,674 @@
+============================================================
+ANTAÑA: LA MEMORIA DEL SOL
+DOCUMENTACIÓN DE PRODUCCIÓN DE AUDIO
+====================================
+
+Proyecto:
+ANTAÑA: LA MEMORIA DEL SOL
+
+Tipo:
+Cinemática de videojuego de aventura
+
+Estética:
+2D Dark Fantasy / Distopía tecnológica
+
+Duración del montaje visual:
+1:55 aproximadamente
+
+Resolución:
+1920 × 1080
+
+Relación de aspecto:
+16:9
+
+============================================================
+
+1. ESTADO ACTUAL DEL PROYECTO
+   ============================================================
+
+Se realizó previamente la generación de imágenes clave (keyframes)
+y posteriormente la generación de videos cortos mediante herramientas
+de inteligencia artificial.
+
+Los videos generados fueron recopilados y montados manualmente en
+un único video final.
+
+El montaje visual actual tiene una duración aproximada de:
+
+1 minuto y 55 segundos.
+
+El siguiente proceso corresponde exclusivamente a la producción de
+audio para complementar el montaje visual.
+
+============================================================
+2. OBJETIVO DEL AUDIO
+=====================
+
+El objetivo es construir una banda sonora completa para acompañar
+el video, utilizando diferentes capas de audio:
+
+* Narración principal.
+* Diálogos de personajes.
+* Testimonio oral.
+* Música ambiental.
+* Efectos de sonido.
+* Sonidos de interfaz tecnológica.
+* Sonidos ambientales naturales.
+
+La intención es que el audio no se limite a describir lo que aparece
+en pantalla, sino que aporte contexto, significado y reflexión.
+
+La narración debe acompañar visualmente la historia y reforzar el
+tema principal:
+
+"La tecnología puede conservar la memoria, pero son las personas
+quienes la mantienen viva."
+
+============================================================
+3. ESTRUCTURA GENERAL DEL AUDIO
+===============================
+
+Se decidió utilizar una estructura sencilla para evitar una
+excesiva variedad musical.
+
+La banda sonora se divide principalmente en tres ambientes:
+
+1. Ambiente ancestral.
+2. Ambiente futurista.
+3. Ambiente de memoria y cierre.
+
+Estos ambientes se utilizan como una evolución musical continua
+a lo largo de la historia.
+
+============================================================
+4. AMBIENTE MUSICAL 1 — MUNDO ANCESTRAL
+=======================================
+
+Tiempo aproximado:
+
+00:00 – 00:32
+
+Función:
+
+Representar el mundo ancestral, el Cerro Antaña, la comunidad,
+la ceremonia y la relación con la tierra.
+
+Prompt utilizado para generación musical:
+
+"Cinematic Andean ambient music, mysterious, solemn and emotional.
+Soft Andean flute, subtle charango textures, gentle atmospheric
+percussion and warm natural ambience. Slow, minimal and spacious,
+suitable for narration. Evoke ancient traditions, mountains,
+spirituality and cultural memory. No vocals, no strong rhythm."
+
+Características buscadas:
+
+* Ambiente andino.
+* Misterioso.
+* Solemne.
+* Emocional.
+* Minimalista.
+* Espacioso para permitir la narración.
+* Sin voces.
+* Sin ritmo fuerte.
+
+============================================================
+5. AMBIENTE MUSICAL 2 — MUNDO FUTURISTA
+=======================================
+
+Tiempo aproximado:
+
+00:33 – 01:02
+
+Función:
+
+Representar la ciudad futurista y la sociedad tecnológica
+desconectada de sus raíces.
+
+Prompt utilizado para generación musical:
+
+"Dark futuristic ambient music, minimal and cinematic. Soft
+electronic drones, subtle digital pulses and atmospheric synthetic
+textures. Mysterious, melancholic and introspective, representing
+a technologically advanced but disconnected society. Slow and
+spacious, suitable for narration. No vocals, no strong beat."
+
+Características buscadas:
+
+* Electrónica ambiental.
+* Oscura.
+* Minimalista.
+* Futurista.
+* Melancólica.
+* Misteriosa.
+* Sin ritmo fuerte.
+* Espacio suficiente para narración y diálogos.
+
+============================================================
+6. AMBIENTE MUSICAL 3 — MEMORIA Y CIERRE
+========================================
+
+Tiempo aproximado:
+
+01:03 – 01:55
+
+Función:
+
+Representar el descubrimiento de la memoria, el regreso a Antaña,
+la recuperación del legado y la reflexión final.
+
+Prompt utilizado:
+
+"Emotional cinematic ambient music combining subtle futuristic
+electronic textures with warm Andean-inspired instruments. Slow,
+reflective and hopeful, gradually becoming more emotional.
+Represents the rediscovery and preservation of cultural memory,
+ending with a sense of peace, continuity and hope. No vocals,
+no strong rhythm."
+
+Características buscadas:
+
+* Fusión de elementos andinos y electrónicos.
+* Emocional.
+* Reflexiva.
+* Esperanzadora.
+* Progresiva.
+* Sin voces.
+* Sin ritmo fuerte.
+* Sensación de continuidad y recuperación.
+
+============================================================
+7. EVOLUCIÓN MUSICAL
+====================
+
+La música sigue la evolución narrativa del proyecto:
+
+MUNDO ANCESTRAL
+↓
+MEMORIA
+↓
+TRANSICIÓN
+↓
+MUNDO TECNOLÓGICO
+↓
+DESCUBRIMIENTO
+↓
+RECUPERACIÓN
+↓
+TRANSMISIÓN
+↓
+MEMORIA VIVA
+
+La transición entre ambientes no debe sentirse como un cambio
+brusco de canciones.
+
+Se utilizarán fundidos cruzados (crossfade) para que las diferentes
+pistas parezcan formar parte de una misma banda sonora.
+
+============================================================
+8. NARRACIÓN PRINCIPAL
+======================
+
+Se decidió utilizar un narrador como voz principal de la cinemática.
+
+La función del narrador es:
+
+* Aportar contexto.
+* Conectar las diferentes escenas.
+* Explicar el significado de los acontecimientos.
+* Evitar describir literalmente lo que ya muestra la imagen.
+* Aumentar la carga emocional.
+* Introducir la reflexión final.
+
+La voz seleccionada para la narración es:
+
+"El Faraón - Fullm Clear, Mellow"
+
+Plataforma:
+
+ElevenLabs
+
+Características buscadas:
+
+* Voz masculina.
+* Español neutro.
+* Tono calmado.
+* Voz clara.
+* Timbre maduro.
+* Interpretación reflexiva.
+* Sin exageración de voz de tráiler.
+
+============================================================
+9. CONFIGURACIÓN INICIAL DE LA VOZ
+==================================
+
+Configuración inicial propuesta:
+
+Speed:
+1.0
+
+Stability:
+aproximadamente 50
+
+Similarity:
+aproximadamente 75
+
+Style:
+0 inicialmente, si la interfaz/modelo lo permite.
+
+Speaker Boost:
+desactivado inicialmente.
+
+Estos valores funcionan como punto de partida y pueden modificarse
+después de escuchar las primeras generaciones.
+
+============================================================
+10. ESTRUCTURA DE LA NARRACIÓN
+==============================
+
+La narración se dividió en bloques para facilitar la sincronización
+con el video.
+
+Los bloques no deben generarse necesariamente como un único audio
+de 1:55.
+
+Se recomienda generar y revisar cada bloque individualmente.
+
+Estructura:
+
+BLOQUE 01
+00:00 – 00:16
+Narrador
+Introducción al Cerro Antaña y la memoria.
+
+BLOQUE 02
+00:17 – 00:21
+Anciano
+Diálogo dirigido a Amaru.
+
+BLOQUE 03
+00:22 – 00:32
+Narrador
+Memoria, tradición y paso del tiempo.
+
+BLOQUE 04
+00:33 – 00:35
+Narrador
+Transición al mundo futurista.
+
+BLOQUE 05
+00:36 – 00:45
+Narrador
+Tecnología, datos y recuperación del registro.
+
+BLOQUE 06
+00:46 – 00:51
+Voz de archivo
+Testimonio oral.
+
+BLOQUE 07
+00:52 – 00:55
+Narrador
+Amaru comienza a comprender el significado.
+
+BLOQUE 08
+00:56 – 01:02
+Narrador
+Regreso a Antaña.
+
+BLOQUE 09
+01:03 – 01:10
+Narrador
+Descubrimiento de las ruinas y la tradición.
+
+BLOQUE 10
+01:11 – 01:15
+Narrador
+Concepto de preservar.
+
+BLOQUE 11
+01:16 – 01:20
+Narrador
+Escaneo y recuperación de la memoria.
+
+BLOQUE 12
+01:21 – 01:24
+Amaru
+Reflexión sobre el vestigio.
+
+BLOQUE 13
+01:25 – 01:32
+Narrador
+Recuperación del registro.
+
+BLOQUE 14
+01:33 – 01:39
+Narrador
+Transmisión de la memoria.
+
+BLOQUE 15
+01:40 – 01:47
+Narrador
+Reflexión principal.
+
+BLOQUE 16
+01:48 – 01:54
+Narrador
+Conclusión.
+
+BLOQUE 17
+01:54 – 01:55
+Narrador
+Frase final.
+
+============================================================
+11. DIÁLOGO DEL ANCIANO
+=======================
+
+Tiempo:
+
+00:17 – 00:21
+
+Voz:
+
+Anciano.
+
+Texto adaptado al español:
+
+"La tierra habla en silencio, Amaru. Debemos aprender a escuchar
+antes de actuar."
+
+La frase originalmente estaba en inglés y se decidió adaptarla al
+español manteniendo aproximadamente la duración del diálogo
+original.
+
+============================================================
+12. TESTIMONIO DEL ARCHIVO
+==========================
+
+Tiempo:
+
+00:46 – 00:51
+
+Voz:
+
+Grabación de archivo / testimonio oral.
+
+Texto:
+
+"Bailamos al ritmo de la música, honrando la continuidad..."
+
+La voz debe diferenciarse claramente de la voz del narrador.
+
+Se recomienda aplicar posteriormente un tratamiento de audio que
+simule una grabación antigua:
+
+* Ligera reducción de calidad.
+* Ruido de grabación muy sutil.
+* Compresión.
+* Reducción de frecuencias altas.
+* Pequeña distorsión.
+
+============================================================
+13. DIÁLOGO DE AMARU
+====================
+
+Tiempo:
+
+01:21 – 01:24
+
+Voz:
+
+Amaru.
+
+Texto:
+
+"Este vestigio guarda la memoria de una tradición olvidada.
+Debemos recordarla."
+
+La interpretación debe expresar comprensión y descubrimiento,
+no una lectura informativa.
+
+============================================================
+14. EFECTOS DE SONIDO
+=====================
+
+Los efectos se generarán y/o incorporarán posteriormente de manera
+individual.
+
+No se decidió generar una pista de efectos completa mediante IA.
+
+Se utilizarán efectos independientes para tener mayor control
+durante la edición.
+
+Efectos previstos:
+
+* Viento de montaña.
+* Fuego crepitando.
+* Pasos sobre tierra.
+* Roce de tela.
+* Escaneo tecnológico.
+* Activación de KUSI.
+* Procesamiento de datos.
+* Confirmación digital.
+* Sincronización.
+* Actualización de registro.
+* Conexión de red.
+* Campana digital.
+* Ambiente urbano futurista.
+
+============================================================
+15. EFECTOS TECNOLÓGICOS PRINCIPALES
+====================================
+
+Los efectos de tecnología serán especialmente importantes en:
+
+00:36 – 00:45
+Análisis y reconocimiento del tejido.
+
+01:16 – 01:20
+Escaneo holográfico del tejido.
+
+01:25 – 01:32
+Actualización del registro.
+
+01:33 – 01:39
+Transmisión y certificación mediante KUSI.
+
+Estos sonidos deben ser sutiles y no deben cubrir la voz del
+narrador.
+
+============================================================
+16. HERRAMIENTAS DE IA CONSIDERADAS
+===================================
+
+NARRACIÓN Y VOCES:
+
+ElevenLabs
+
+Uso:
+
+* Narrador.
+* Voz del anciano.
+* Voz de Amaru.
+* Voz del archivo.
+
+Voz seleccionada para el narrador:
+
+"El Faraón - Fullm Clear, Mellow"
+
+EFECTOS DE SONIDO:
+
+ElevenLabs Sound Effects
+
+Uso previsto:
+
+* Escaneo.
+* Interfaz.
+* Procesamiento.
+* Confirmaciones.
+* Sonidos tecnológicos.
+
+MÚSICA:
+
+Se puede utilizar un generador musical IA como Suno, Udio u otra
+herramienta equivalente.
+
+El proyecto no depende de una única herramienta para toda la
+producción sonora.
+
+============================================================
+17. ORGANIZACIÓN RECOMENDADA DE LOS ARCHIVOS
+============================================
+
+audio/
+│
+├── narracion/
+│   └── narracion_principal/
+│
+├── voces/
+│   ├── anciano/
+│   ├── amaru/
+│   └── archivo/
+│
+├── musica/
+│   ├── ancestral/
+│   ├── futurista/
+│   └── memoria_cierre/
+│
+├── sfx/
+│   ├── naturales/
+│   ├── ceremonia/
+│   └── tecnologia/
+│
+└── final/
+└── mezcla_audio/
+
+============================================================
+18. FLUJO DE PRODUCCIÓN DE AUDIO
+================================
+
+El flujo establecido es:
+
+1. Seleccionar la voz principal.
+
+2. Generar la narración por bloques.
+
+3. Comprobar que cada bloque tenga una duración compatible
+   con la escena correspondiente.
+
+4. Generar las voces secundarias.
+
+5. Generar o seleccionar la música ambiental.
+
+6. Generar o seleccionar los efectos de sonido.
+
+7. Importar todos los elementos al editor de video.
+
+8. Sincronizar narración con las imágenes.
+
+9. Sincronizar diálogos con los personajes.
+
+10. Colocar efectos de sonido según las acciones visuales.
+
+11. Ajustar la música para que no compita con la narración.
+
+12. Realizar la mezcla final.
+
+13. Revisar el video completo.
+
+14. Exportar la versión final.
+
+============================================================
+19. PRINCIPIO DE MEZCLA
+=======================
+
+La voz debe tener prioridad sobre todos los demás elementos.
+
+Jerarquía aproximada:
+
+1. Narración / diálogo.
+2. Efectos importantes.
+3. Música.
+4. Ambiente.
+
+La música debe bajar ligeramente cuando exista narración o diálogo.
+
+Los efectos tecnológicos tampoco deben cubrir las palabras.
+
+Los sonidos ambientales deben permanecer principalmente como fondo.
+
+============================================================
+20. PRINCIPIO NARRATIVO DEL AUDIO
+=================================
+
+El audio debe reforzar la idea central de la obra:
+
+La tecnología no es presentada como la responsable de mantener
+viva una cultura.
+
+La tecnología funciona como una herramienta para conservar,
+recuperar y transmitir información.
+
+La continuidad cultural depende finalmente de las personas.
+
+La evolución sonora representa esta idea:
+
+PASADO:
+música andina y ambiente natural.
+
+FUTURO:
+música electrónica y ambiente tecnológico.
+
+RECUPERACIÓN:
+fusión de ambos mundos.
+
+CIERRE:
+predominio emocional y cálido con elementos de ambas identidades.
+
+============================================================
+21. ESTADO ACTUAL
+=================
+
+COMPLETADO:
+
+[X] Storyboard narrativo.
+[X] Keyframes.
+[X] Generación de videos mediante IA.
+[X] Montaje de todos los videos.
+[X] Video visual de aproximadamente 1:55.
+[X] Selección de voz principal.
+[X] Guion de narración.
+[X] División de narración en bloques.
+[X] Diseño general de ambientes musicales.
+[X] Definición de efectos de sonido necesarios.
+
+============================================================
+22. RESULTADO ESPERADO
+======================
+
+El producto final será una cinemática audiovisual de
+aproximadamente 1 minuto y 55 segundos que combine:
+
+* Imágenes generadas mediante IA.
+* Videos generados mediante IA.
+* Montaje audiovisual manual.
+* Narración generada mediante IA.
+* Voces de personajes.
+* Testimonio oral.
+* Música ambiental generada mediante IA.
+* Efectos sonoros.
+* Diseño sonoro tecnológico.
+* Edición y mezcla manual.
+
+El resultado busca integrar tecnología generativa con una narrativa
+sobre memoria cultural, territorio, tradición y transmisión.
+
+La estructura sonora deberá acompañar el viaje de Amaru desde una
+sociedad tecnológicamente avanzada pero desconectada de su pasado
+hasta el descubrimiento, recuperación y transmisión de la memoria
+del Cerro Antaña.
+
+============================================================
+FIN DEL DOCUMENTO
+=================

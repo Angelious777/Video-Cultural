@@ -1,343 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-
-    <!--
-        ==========================================================
-        CONFIGURACIÓN DE LA PÁGINA
-        ==========================================================
-
-        Si posteriormente quieres cambiar el título que aparece
-        en la pestaña del navegador, modifica este texto.
-    -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>ANTAÑA: La Memoria del Sol</title>
-
-    <!-- CSS principal -->
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ANTAÑA: La Memoria del Sol — archivo de producción audiovisual híbrida.">
+  <title>ANTAÑA · La Memoria del Sol</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
-
 <body>
-
-    <!-- ==========================================================
-         FONDO / EFECTOS
-         ========================================================== -->
-
-    <div class="background-overlay"></div>
-
-
-    <!-- ==========================================================
-         NAVEGACIÓN
-         ========================================================== -->
-
-    <header class="navbar">
-
-        <div class="nav-logo">
-            ANTAÑA
-        </div>
-
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#proyecto">Proyecto</a>
-            <a href="#requisitos">Presentación</a>
-        </nav>
-
-    </header>
-
-
-    <!-- ==========================================================
-         PORTADA
-         ========================================================== -->
-
-    <main>
-
-        <section id="inicio" class="hero">
-
-            <div class="hero-content">
-
-                <!--
-                    AQUÍ PUEDES CAMBIAR EL TÍTULO PRINCIPAL
-                -->
-
-                <p class="eyebrow">
-                    TALLER DE PROYECTOS · DESARROLLO DE SOFTWARE
-                </p>
-
-                <h1>
-                    ANTAÑA
-                    <span>La Memoria del Sol</span>
-                </h1>
-
-                <p class="hero-description">
-                    Del relato oral a una experiencia audiovisual
-                    y digital.
-                </p>
-
-                <div class="hero-data">
-
-                    <div>
-                        <span>Estudiante</span>
-                        <strong>Angel Daniel Escobar</strong>
-                    </div>
-
-                    <div>
-                        <span>Mención</span>
-                        <strong>Desarrollo de Software</strong>
-                    </div>
-
-                    <div>
-                        <span>Duración</span>
-                        <strong>1:55</strong>
-                    </div>
-
-                </div>
-
-                <button class="primary-button" onclick="scrollToSection('proyecto')">
-                    Explorar proyecto
-                </button>
-
-            </div>
-
-        </section>
-
-
-        <!-- ======================================================
-             INTRODUCCIÓN
-             ====================================================== -->
-
-        <section id="proyecto" class="intro-section">
-
-            <div class="section-label">
-                01 · EL PROYECTO
-            </div>
-
-            <div class="intro-grid">
-
-                <div>
-
-                    <h2>
-                        Una memoria que
-                        <span>decidió continuar.</span>
-                    </h2>
-
-                </div>
-
-                <div>
-
-                    <p>
-                        ANTAÑA: La Memoria del Sol parte de un relato
-                        relacionado con la tradición del Año Nuevo
-                        Aymara en el Cerro Antaña.
-                    </p>
-
-                    <p>
-                        La historia primero conserva el contexto
-                        original del relato y posteriormente plantea
-                        una reinterpretación tecnológica situada
-                        en un futuro distante.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ======================================================
-             REQUISITOS
-             ====================================================== -->
-
-        <section id="requisitos" class="requirements-section">
-
-            <div class="section-heading">
-
-                <div class="section-label">
-                    02 · PRESENTACIÓN
-                </div>
-
-                <h2>
-                    Componentes del proyecto
-                </h2>
-
-                <p>
-                    Selecciona cada elemento para explorar
-                    la documentación del proyecto.
-                </p>
-
-            </div>
-
-
-            <!-- ==================================================
-                 BOTONES
-                 ================================================== -->
-
-            <div class="requirements-grid">
-
-                <button
-                    class="requirement-button active"
-                    data-section="relato">
-
-                    <span class="number">01</span>
-                    <span>Relato elegido</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="adaptacion">
-
-                    <span class="number">02</span>
-                    <span>Adaptación</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="guion">
-
-                    <span class="number">03</span>
-                    <span>Guion técnico-literario</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="heroe">
-
-                    <span class="number">04</span>
-                    <span>Camino del Héroe</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="storyboard">
-
-                    <span class="number">05</span>
-                    <span>Storyboard</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="video">
-
-                    <span class="number">06</span>
-                    <span>Video final</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="kusi">
-
-                    <span class="number">07</span>
-                    <span>Solución · KUSI</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="mockups">
-
-                    <span class="number">08</span>
-                    <span>Mockups</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="ia">
-
-                    <span class="number">09</span>
-                    <span>Uso de IA</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="presentacion">
-
-                    <span class="number">10</span>
-                    <span>Presentación</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="conclusion">
-
-                    <span class="number">11</span>
-                    <span>Conclusiones</span>
-
-                </button>
-
-
-                <button
-                    class="requirement-button"
-                    data-section="creditos">
-
-                    <span class="number">12</span>
-                    <span>Créditos</span>
-
-                </button>
-
-            </div>
-
-
-            <!-- ==================================================
-                 CONTENEDOR DINÁMICO
-                 ================================================== -->
-
-            <div id="content-container" class="content-container">
-
-                <!--
-                    JavaScript colocará aquí el contenido
-                    correspondiente al botón seleccionado.
-                -->
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- ==========================================================
-         FOOTER
-         ========================================================== -->
-
-    <footer>
-
-        <div>
-            ANTAÑA · LA MEMORIA DEL SOL
-        </div>
-
-        <div>
-            Taller de Proyectos · Desarrollo de Software
-        </div>
-
-    </footer>
-
-
-    <!-- JavaScript -->
-    <script src="js/script.js"></script>
-
+  <div class="background-overlay"></div>
+  <header class="navbar">
+    <a class="nav-logo" href="#inicio">ANTAÑA</a>
+    <nav aria-label="Navegación"><a href="#pelicula">Película</a><a href="#archivo">Archivo</a><a href="#proceso">Proceso</a></nav>
+  </header>
+  <main>
+    <section id="inicio" class="hero">
+      <img class="hero-image" src="assets/mockup/keyframes/KF_01.jpg" alt="Cerro Antaña antes del amanecer">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">CINEMÁTICA AUDIOVISUAL · PROYECTO MULTIMEDIA</p>
+        <h1>ANTAÑA <span>La Memoria del Sol</span></h1>
+        <p class="hero-description">Un viaje desde la memoria oral del Cerro Antaña hasta un futuro donde KUSI ayuda a recuperar, comprender y transmitir el legado cultural.</p>
+        <div class="hero-data"><div><span>Producción</span><strong>Angel Daniel Escobar</strong></div><div><span>Video final</span><strong>2:06 min · 1920 × 1080</strong></div><div><span>Estética</span><strong>2D Dark Fantasy</strong></div></div>
+        <a class="primary-button" href="#pelicula">Ver película final</a>
+      </div>
+    </section>
+    <section id="pelicula" class="feature-section">
+      <div class="section-label">01 · OBRA TERMINADA</div>
+      <div class="feature-grid"><div><h2>La memoria ya está en movimiento.</h2><p>El montaje final reúne los clips generados a partir de imágenes, la narración, los diálogos, la música ambiental y la edición manual. El resultado es una cinemática de 2 minutos y 6 segundos.</p><div class="facts"><span>11 escenas narrativas</span><span>16:9 · MP4</span><span>Montaje: Clipchamp</span></div></div><div class="final-video"><video controls preload="metadata" poster="assets/mockup/keyframes/KF_01.jpg"><source src="assets/videos/final/antana-final.mp4" type="video/mp4">Tu navegador no puede reproducir el video final.</video></div></div>
+    </section>
+    <section id="archivo" class="archive-section">
+      <div class="section-heading"><div class="section-label">02 · ARCHIVO DE PRODUCCIÓN</div><h2>Todo el proceso, disponible para explorar.</h2><p>La página reúne los recursos originales y las decisiones técnicas que construyeron la obra final.</p></div>
+      <div class="archive-tabs" role="tablist" aria-label="Archivo de producción">
+        <button class="tab active" data-section="resumen">Resumen</button><button class="tab" data-section="maestras">Imágenes maestras</button><button class="tab" data-section="keyframes">Keyframes</button><button class="tab" data-section="clips">Clips IA</button><button class="tab" data-section="audio">Audio</button><button class="tab" data-section="narrativa">Narrativa</button>
+      </div>
+      <div id="content-container" class="content-container" aria-live="polite"></div>
+    </section>
+    <section id="proceso" class="process-section"><div class="section-label">03 · TECNOLOGÍAS Y MÉTODO</div><h2>IA como herramienta; dirección humana como estructura.</h2><p>El desarrollo combina generación de recursos, selección crítica, montaje, mezcla y publicación web.</p><div class="method-flow"><span>Idea y guion</span><b>→</b><span>Imagen IA</span><b>→</b><span>Keyframes</span><b>→</b><span>Video IA</span><b>→</b><span>Clipchamp</span><b>→</b><span>Audio IA</span><b>→</b><span>Video final</span><b>→</b><span>Web</span></div><div class="tool-grid"><article><h3>Generación</h3><p>ChatGPT, Google Gemini, Kling AI, Hailuo AI, Vidu AI y Google Flow Studio.</p></article><article><h3>Sonido</h3><p>ElevenLabs para voces, diálogos y efectos; Google Flow Music para las tres atmósferas musicales.</p></article><article><h3>Edición y publicación</h3><p>Microsoft Clipchamp para el montaje; GitHub y Render para control, despliegue y acceso web.</p></article></div></section>
+  </main>
+  <footer><span>ANTAÑA · LA MEMORIA DEL SOL</span><span>Adaptación y producción audiovisual · Angel Daniel Escobar</span></footer>
+  <script src="js/script.js"></script>
 </body>
-
 </html>
